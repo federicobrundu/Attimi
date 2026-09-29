@@ -17,7 +17,6 @@ export default function Home() {
       <About />
       <Experience />
       <Gallery />
-      <DestinationWeddings />
       <CTA />
     </main>
   );

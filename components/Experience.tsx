@@ -5,23 +5,23 @@ import { motion } from "framer-motion";
 const steps = [
   {
     n: "01",
-    title: "Ascolto",
-    body: "Primo incontro per capire la vostra visione: stile, budget, location, numero di ospiti e ogni preferenza personale.",
+    title: "Vi ascoltiamo",
+    body: "Il primo incontro è tutto: ci raccontate chi siete, cosa sognate, dove volete essere felici. Noi prendiamo appunti.",
   },
   {
     n: "02",
-    title: "Progettazione",
-    body: "Sviluppiamo un concept completo: musica, setup tecnologico, piano fotografico e progetto floreale in un'unica proposta.",
+    title: "Progettiamo insieme",
+    body: "Costruiamo un concept completo: musica, setup tecnologico, piano fotografico e progetto floreale in un'unica proposta pensata per voi.",
   },
   {
     n: "03",
-    title: "Coordinamento",
-    body: "Gestiamo fornitori, sopralluoghi, permessi e timing. Voi non dovete preoccuparvi di niente: ci pensiamo noi.",
+    title: "Ci occupiamo di tutto",
+    body: "Sopralluoghi, prove tecniche, logistica, timing: ogni aspetto operativo è nelle nostre mani. Il vostro unico compito è arrivare felici.",
   },
   {
     n: "04",
-    title: "Il Grande Giorno",
-    body: "Il nostro team è presente dalla cerimonia al last dance. Ogni dettaglio eseguito in perfetta sincronia.",
+    title: "Il vostro giorno",
+    body: "Il nostro team è presente dalla cerimonia all'ultimo ballo. Precisi, discreti, emozionati quanto voi.",
   },
 ];
 
@@ -39,7 +39,7 @@ export default function Experience() {
           Come lavoriamo
         </p>
         <h2 className="font-display text-4xl font-light text-[#F8E9D8] md:text-5xl">
-          Il nostro processo
+          Come vi prendiamo cura
         </h2>
         <div className="mt-5 h-px w-12 bg-[#C7B299]/30" />
       </motion.div>

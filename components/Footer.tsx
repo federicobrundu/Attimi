@@ -1,12 +1,10 @@
 import Link from "next/link";
-import Image from "next/image";
-import { asset } from "@/lib/asset";
+import { AttimiLogoHorizontal } from "@/components/LogoMark";
 
 const navLinks = [
   { label: "Chi Siamo", href: "/about" },
   { label: "Servizi", href: "/servizi" },
   { label: "Portfolio", href: "/portfolio" },
-  { label: "Destination", href: "/destination" },
   { label: "Contatti", href: "/contatti" },
 ];
 
@@ -20,7 +18,6 @@ const serviceLinks = [
 const socialLinks = [
   { label: "Instagram", href: "https://www.instagram.com/attimiwedding?stkn=MTR0cTl5ZmkwZXAxbQ==" },
   { label: "Facebook", href: "https://facebook.com" },
-  { label: "Pinterest", href: "https://pinterest.com" },
 ];
 
 export default function Footer() {
@@ -31,13 +28,7 @@ export default function Footer() {
           <div className="col-span-2 flex flex-col gap-4 md:col-span-1">
             {/* Logo */}
             <Link href="/" className="inline-block transition-opacity duration-200 hover:opacity-70">
-              <Image
-                src={asset("/logo/svg/logo-footer.svg")}
-                alt="ATTIMI Wedding Experience"
-                width={200}
-                height={47}
-                unoptimized
-              />
+              <AttimiLogoHorizontal className="h-12 w-auto" />
             </Link>
             <p className="mt-3 font-display text-base italic text-[#C7B299]/70">
               Costruiamo esperienze che restano.
@@ -95,20 +86,12 @@ export default function Footer() {
                 {s.label}
               </a>
             ))}
-            <p className="mt-4 font-sans text-[10px] leading-relaxed tracking-wide text-[#F8E9D8]/20">
-              Roma, Italia
-              <br />
-              Destination Weddings
-            </p>
           </div>
         </div>
 
         <div className="my-12 h-px bg-[#C7B299]/10" />
 
         <div className="flex flex-col items-center justify-between gap-4 md:flex-row">
-          <p className="font-sans text-[10px] uppercase tracking-[0.35em] text-[#F8E9D8]/20">
-            Roma &nbsp;|&nbsp; Italia &amp; Destination Weddings
-          </p>
           <p className="font-sans text-[10px] tracking-wider text-[#F8E9D8]/20">
             &copy; {new Date().getFullYear()} ATTIMI Wedding Experience
           </p>

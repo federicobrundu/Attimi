@@ -10,11 +10,11 @@ const locations = [
 ];
 
 const included = [
-  "Sopralluogo location in loco",
-  "Coordinamento fornitori locali",
-  "Gestione permessi e logistica",
+  "Sopralluogo della location prima del grande giorno",
+  "Selezione e gestione dei partner locali",
+  "Logistica, permessi e aspetti organizzativi",
   "Trasporto attrezzatura audio e luci",
-  "Alloggio team incluso nel preventivo",
+  "Alloggio del team incluso nel preventivo",
   "Backup completo di ogni servizio",
 ];
 
@@ -24,7 +24,7 @@ export default function DestinationPage() {
       <InternalHero
         label="Destination Weddings"
         title="Il vostro matrimonio,<br /><em class='text-[#C7B299]'>ovunque nel mondo.</em>"
-        subtitle="Portiamo tutta la nostra esperienza e il nostro team ovunque vogliate celebrare. Nessun compromesso sulla qualità, nessuna location troppo lontana."
+        subtitle="Il vostro giorno non conosce confini. Portiamo con noi ogni competenza, ogni attrezzatura, ogni passione — ovunque vogliate essere felici."
         image="/images/portfolio-5.jpg"
         vh={60}
       />

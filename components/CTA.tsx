@@ -63,9 +63,10 @@ export default function CTA() {
           transition={{ duration: 0.7, ease: "easeOut" as const, delay: 0.3 }}
           className="font-sans text-sm leading-8 tracking-wide text-[#F8E9D8]/50"
         >
-          Raccontateci il vostro sogno. Pensiamo noi a tutto il resto:
-          musica, tecnologia, fotografia, fiori e coordinamento completo.
-          Un unico team, una sola visione, il vostro giorno perfetto.
+          Raccontateci di voi: dove vi siete innamorati, come immaginate quel giorno,
+          cosa vi fa sorridere. Noi ci prendiamo cura di tutto il resto — musica,
+          fotografia, tecnologia e fiori — per trasformare ogni attimo in un ricordo
+          che dura per sempre.
         </motion.p>
 
         <motion.div

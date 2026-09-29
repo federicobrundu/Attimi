@@ -11,32 +11,32 @@ const services = [
     id: "musica",
     label: "Musica & DJ Set",
     image: asset("/images/service-music.jpg"),
-    headline: "La colonna sonora del vostro matrimonio.",
-    body: "Live band, DJ set e impianti audio professionali per ogni momento della giornata: cerimonia, cocktail, cena e ballo. Selezioniamo i migliori artisti e costruiamo una scaletta su misura per voi.",
+    headline: "La colonna sonora perfetta per ogni momento.",
+    body: "Dal corteo alla festa, ogni istante musicale è curato nei minimi dettagli. Scegliamo gli artisti, costruiamo la scaletta, gestiamo l'impianto: voi vi godete la musica.",
     items: ["Live band e quartetti d'archi", "DJ set con console professionale", "Impianto audio HD per cerimonia e ricevimento", "Luci base e uplighting", "MC e presentatore", "Musica di sottofondo personalizzata"],
   },
   {
     id: "it",
     label: "Servizi IT",
     image: asset("/images/service-it.jpg"),
-    headline: "La tecnologia al servizio dell'emozione.",
-    body: "Creiamo soluzioni digitali eleganti per rendere ogni aspetto del vostro matrimonio più fluido e memorabile: dal sito agli ospiti, dalla foto cloud al giorno stesso.",
+    headline: "La tecnologia che non si vede, ma si sente.",
+    body: "Creiamo strumenti digitali eleganti per rendere il vostro matrimonio più connesso e condivisibile. Dal sito personalizzato alle foto istantanee in cloud, fino allo streaming live per chi è lontano.",
     items: ["Sito matrimonio personalizzato", "Partecipazioni digitali animate", "Cloud foto istantanee per gli ospiti", "QR code su ogni tavolo", "Mini-app evento con programma e mappa", "Streaming live per chi non può essere presente"],
   },
   {
     id: "foto",
     label: "Foto & Video",
     image: asset("/images/service-photo-video.jpg"),
-    headline: "Il racconto cinematografico del vostro giorno.",
-    body: "Un team di fotografi e videomaker specializzati in matrimoni con un approccio editoriale e cinematografico. Ogni scatto è un'opera d'arte. Ogni frame del video racconta una storia.",
+    headline: "Immagini che raccontano, emozioni che restano.",
+    body: "Un team di fotografi e videomaker con un occhio cinematografico e un approccio editoriale. Ogni scatto è scelto, ogni sequenza è costruita per emozionare — anche tra vent'anni.",
     items: ["Reportage fotografico full day", "Video cinematografico con colonna sonora originale", "Riprese con drone autorizzato", "Secondo fotografo e videografo", "Album fine-art stampato in Italia", "Consegna digitale con galleria privata"],
   },
   {
     id: "fiori",
     label: "Fiori & Décor",
     image: asset("/images/service-flowers.jpg"),
-    headline: "Allestimenti che trasformano ogni spazio.",
-    body: "I nostri floral designer creano ambienti unici e raffinati, in perfetta armonia con la palette e lo stile del matrimonio. Dall'arco della cerimonia alle centrotavola del ricevimento.",
+    headline: "L'atmosfera si costruisce anche con i fiori.",
+    body: "I nostri floral designer creano scenografie floreali su misura, in perfetta armonia con la vostra storia e il vostro stile. Dall'arco della cerimonia alle centrotavola del ricevimento.",
     items: ["Arco floreale per cerimonia", "Centrotavola e tablescape", "Bouquet sposa e mise en place", "Addobbi navata e percorso", "Fiori all'occhiello per le giacche", "Scenografie personalizzate"],
   },
 ];
@@ -46,8 +46,8 @@ export default function ServicesPage() {
     <main className="bg-[#111010]">
       <InternalHero
         label="I nostri servizi"
-        title="Tutto sotto un&rsquo;unica regia."
-        subtitle="Un solo team coordina ogni aspetto del vostro matrimonio. Nessun fornitore da inseguire. Solo un'esperienza integrata, curata e senza stress."
+        title="Quattro specialità,<br />un solo team."
+        subtitle="Ogni servizio che offriamo è pensato in armonia con gli altri. Perché il vostro matrimonio sia perfetto in ogni sfumatura, senza compromessi."
         image="/images/service-music.jpg"
       />
 
@@ -110,8 +110,17 @@ export default function ServicesPage() {
           transition={{ duration: 0.7, ease: "easeOut" as const }}
           className="font-display text-3xl font-light italic text-[#C7B299]"
         >
-          Costruiamo il tuo pacchetto su misura.
+          Non avete trovato esattamente quello che cercate?
         </motion.h2>
+        <motion.p
+          initial={{ opacity: 0, y: 12 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.7, ease: "easeOut" as const, delay: 0.15 }}
+          className="mt-4 font-sans text-sm leading-8 tracking-wide text-[#F8E9D8]/45"
+        >
+          Ogni proposta è costruita attorno a voi. Scriveteci e troviamo insieme la soluzione giusta.
+        </motion.p>
         <motion.div
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}

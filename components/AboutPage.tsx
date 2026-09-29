@@ -49,14 +49,14 @@ export default function AboutPage() {
             className="flex flex-col justify-center gap-6"
           >
             <p className="font-sans text-sm leading-8 tracking-wide text-[#F8E9D8]/55">
-              ATTIMI nasce dalla visione che un matrimonio perfetto non si costruisce
-              sommando fornitori indipendenti, ma orchestrando ogni elemento con una
-              regia unica, coerente ed emozionale.
+              ATTIMI nasce da un&rsquo;idea semplice: il vostro matrimonio è una storia
+              unica, e merita di essere raccontata con coerenza. Non da professionisti
+              che non si conoscono, ma da un team che condivide ogni scelta, ogni
+              dettaglio, ogni emozione.
             </p>
             <p className="font-sans text-sm leading-8 tracking-wide text-[#F8E9D8]/55">
-              Siamo un team multidisciplinare: musicisti, ingegneri del suono,
-              sviluppatori web, fotografi cinematografici e floral designer.
-              Tutti sotto un unico cappello: ATTIMI.
+              Musica, fotografia, fiori, tecnologia: quattro mondi che in ATTIMI parlano
+              la stessa lingua.
             </p>
           </motion.div>
         </div>

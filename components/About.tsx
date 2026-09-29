@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 
 const values = [
   {
-    label: "Un solo interlocutore",
+    label: "Un solo punto di riferimento",
     desc: "Musica, tecnologia, fotografia e fiori coordinati da un'unica regia. Nessun caos, solo armonia.",
   },
   {

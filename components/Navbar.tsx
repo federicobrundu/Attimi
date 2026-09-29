@@ -1,17 +1,15 @@
 "use client";
 
 import Link from "next/link";
-import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { asset } from "@/lib/asset";
+import { AttimiLogoNavbar } from "@/components/LogoMark";
 
 const links = [
   { label: "Chi Siamo", href: "/about" },
   { label: "Servizi", href: "/servizi" },
   { label: "Portfolio", href: "/portfolio" },
-  { label: "Destination", href: "/destination" },
   { label: "Contatti", href: "/contatti" },
 ];
 
@@ -46,14 +44,7 @@ export default function Navbar() {
             className="flex items-center transition-opacity duration-200 hover:opacity-70"
             aria-label="ATTIMI — torna alla home"
           >
-            <Image
-              src={asset("/logo/svg/logo-navbar.svg")}
-              alt="ATTIMI"
-              width={152}
-              height={31}
-              priority
-              unoptimized
-            />
+            <AttimiLogoNavbar className="h-8 w-auto" />
           </Link>
 
           <nav className="hidden items-center gap-8 md:flex">

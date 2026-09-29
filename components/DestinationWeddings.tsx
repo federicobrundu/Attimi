@@ -54,17 +54,17 @@ export default function DestinationWeddings() {
             className="my-8 h-px w-12 origin-left bg-[#C7B299]/30"
           />
 
-          <motion.p
+            <motion.p
             initial={{ opacity: 0, y: 16 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.7, ease: "easeOut" as const, delay: 0.25 }}
             className="font-sans text-sm leading-8 tracking-wide text-[#F8E9D8]/55"
           >
-            Organizziamo matrimoni completi in tutta Italia e nelle destinazioni
-            più esclusive d&rsquo;Europa. Musica, tecnologia, fotografia, fiori:
-            tutto il nostro team si sposta con voi. Un matrimonio da sogno, senza
-            compromessi, ovunque vogliate celebrarlo.
+            Siate dove volete il vostro matrimonio, ci saremo. Dal Nord Italia
+            alla Costa Azzurra, dalla Puglia alla Grecia, il nostro team porta
+            con sé ogni competenza, ogni attrezzatura, ogni passione.
+            Il vostro sogno non ha confini.
           </motion.p>
 
           <motion.div
