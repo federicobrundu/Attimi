@@ -6,9 +6,15 @@ import { useState } from "react";
 import { asset } from "@/lib/asset";
 import InternalHero from "@/components/InternalHero";
 
+/** Indirizzo della piattaforma che riceve le richieste (visibili nel pannello agenzia) */
+const CONTATTI_URL =
+  process.env.NEXT_PUBLIC_CONTATTI_URL ?? "https://servizi-it-matrimoni.f-brundu7.workers.dev/api/contatto";
+
 export default function ContactPage() {
   const [sent, setSent] = useState(false);
-  const [form, setForm] = useState({ nome: "", email: "", data: "", messaggio: "", servizi: [] as string[] });
+  const [sending, setSending] = useState(false);
+  const [error, setError] = useState("");
+  const [form, setForm] = useState({ nome: "", email: "", telefono: "", data: "", messaggio: "", servizi: [] as string[], sito: "" });
 
   const servizi = ["Musica & DJ Set", "Servizi IT", "Foto & Video", "Fiori & Décor"];
 
@@ -19,9 +25,29 @@ export default function ContactPage() {
     }));
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    setSent(true);
+    setSending(true);
+    setError("");
+    try {
+      const res = await fetch(CONTATTI_URL, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(form),
+      });
+      if (!res.ok) {
+        const j = await res.json().catch(() => ({}));
+        throw new Error(j.errore || "Invio non riuscito");
+      }
+      setSent(true);
+    } catch (err) {
+      setError(
+        (err instanceof Error && err.message !== "Failed to fetch" ? err.message + ". " : "") +
+          "Riprovate tra poco."
+      );
+    } finally {
+      setSending(false);
+    }
   };
 
   return (
@@ -81,6 +107,29 @@ export default function ContactPage() {
                   />
                 </div>
 
+                {/* Telefono */}
+                <div className="flex flex-col gap-2">
+                  <label className="font-sans text-[10px] uppercase tracking-[0.25em] text-[#F8E9D8]/40">Telefono</label>
+                  <input
+                    type="tel"
+                    value={form.telefono}
+                    onChange={(e) => setForm({ ...form, telefono: e.target.value })}
+                    className="border-b border-[#C7B299]/20 bg-transparent pb-2 font-sans text-sm text-[#F8E9D8] outline-none placeholder:text-[#F8E9D8]/20 focus:border-[#C7B299]/50 transition-colors duration-200"
+                    placeholder="+39 …"
+                  />
+                </div>
+
+                {/* Campo trappola anti-spam: invisibile alle persone */}
+                <input
+                  type="text"
+                  tabIndex={-1}
+                  autoComplete="off"
+                  aria-hidden="true"
+                  value={form.sito}
+                  onChange={(e) => setForm({ ...form, sito: e.target.value })}
+                  className="absolute left-[-9999px] h-0 w-0 opacity-0"
+                />
+
                 {/* Data */}
                 <div className="flex flex-col gap-2">
                   <label className="font-sans text-[10px] uppercase tracking-[0.25em] text-[#F8E9D8]/40">Data del matrimonio</label>
@@ -125,11 +174,18 @@ export default function ContactPage() {
                   />
                 </div>
 
+                {error && (
+                  <p role="alert" className="font-sans text-sm text-[#E8A598]">
+                    {error}
+                  </p>
+                )}
+
                 <button
                   type="submit"
-                  className="mt-4 bg-[#C7B299] px-10 py-4 font-sans text-[11px] uppercase tracking-[0.3em] text-[#111010] transition-opacity duration-300 hover:opacity-80"
+                  disabled={sending}
+                  className="mt-4 bg-[#C7B299] px-10 py-4 font-sans text-[11px] uppercase tracking-[0.3em] text-[#111010] transition-opacity duration-300 hover:opacity-80 disabled:opacity-50"
                 >
-                  Invia la richiesta
+                  {sending ? "Invio in corso…" : "Invia la richiesta"}
                 </button>
               </form>
             )}
