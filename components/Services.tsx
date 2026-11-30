@@ -9,8 +9,8 @@ const services = [
     key: "musica",
     image: asset("/images/service-music.jpg"),
     label: "Musica & DJ Set",
-    subtitle: "Live band, DJ set, impianto audio professionale, console e luci base per ogni momento della cerimonia e del ricevimento.",
-    tags: ["Live Band", "DJ Set", "Impianto Audio", "Luci"],
+    subtitle: "Musicisti dal vivo e DJ set per ogni momento: cerimonia, aperitivo, cena spettacolo e party.",
+    tags: ["Cerimonia", "Aperitivo", "Cena Spettacolo", "Party"],
   },
   {
     key: "tech",
