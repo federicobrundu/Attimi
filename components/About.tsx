@@ -5,7 +5,7 @@ import { motion } from "framer-motion";
 const values = [
   {
     label: "Un solo punto di riferimento",
-    desc: "Musica, tecnologia, fotografia e fiori coordinati da un'unica regia. Nessun caos, solo armonia.",
+    desc: "Musica, tecnologia e fotografia coordinate da un'unica regia. Nessun caos, solo armonia.",
   },
   {
     label: "Cura maniacale del dettaglio",
@@ -51,7 +51,7 @@ export default function About() {
         >
           <p className="font-sans text-sm leading-8 tracking-wide text-[#F8E9D8]/55">
             ATTIMI nasce dall&rsquo;unione di professionisti del wedding con competenze
-            in musica, tecnologia, fotografia e floral design. Crediamo che il
+            in musica, tecnologia e fotografia. Crediamo che il
             matrimonio perfetto non si costruisca sommando fornitori, ma orchestrando
             ogni elemento con una visione unica e coerente.
           </p>

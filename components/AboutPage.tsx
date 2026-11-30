@@ -8,8 +8,8 @@ import InternalHero from "@/components/InternalHero";
 
 const values = [
   { n: "01", label: "Unicità", body: "Ogni matrimonio è un progetto irripetibile. Non utilizziamo template: costruiamo ogni esperienza da zero, attorno a voi." },
-  { n: "02", label: "Integrazione", body: "Musica, tecnologia, fotografia e fiori parlano una sola lingua. La nostra. Un'unica regia per un risultato coerente e senza lacune." },
-  { n: "03", label: "Eleganza", body: "Non esiste dettaglio troppo piccolo. Dalla scelta del fiore all'angolazione della prima foto, tutto è pensato per essere perfetto." },
+  { n: "02", label: "Integrazione", body: "Musica, tecnologia e fotografia parlano una sola lingua. La nostra. Un'unica regia per un risultato coerente e senza lacune." },
+  { n: "03", label: "Eleganza", body: "Non esiste dettaglio troppo piccolo. Dalla scelta del primo brano all'angolazione della prima foto, tutto è pensato per essere perfetto." },
   { n: "04", label: "Presenza", body: "Il giorno del matrimonio siamo lì. Non coordiniamo da remoto: il nostro team è presente, preciso e discreto." },
 ];
 
@@ -55,7 +55,7 @@ export default function AboutPage() {
               dettaglio, ogni emozione.
             </p>
             <p className="font-sans text-sm leading-8 tracking-wide text-[#F8E9D8]/55">
-              Musica, fotografia, fiori, tecnologia: quattro mondi che in ATTIMI parlano
+              Musica, fotografia, tecnologia: tre mondi che in ATTIMI parlano
               la stessa lingua.
             </p>
           </motion.div>

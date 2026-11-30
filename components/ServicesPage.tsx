@@ -149,14 +149,6 @@ const services = [
     body: "Un team di fotografi e videomaker con un occhio cinematografico e un approccio editoriale. Ogni scatto è scelto, ogni sequenza è costruita per emozionare — anche tra vent'anni.",
     items: ["Reportage fotografico full day", "Video cinematografico con colonna sonora originale", "Riprese con drone autorizzato", "Secondo fotografo e videografo", "Album fine-art stampato in Italia", "Consegna digitale con galleria privata"],
   },
-  {
-    id: "fiori",
-    label: "Fiori & Décor",
-    image: asset("/images/service-flowers.jpg"),
-    headline: "L'atmosfera si costruisce anche con i fiori.",
-    body: "I nostri floral designer creano scenografie floreali su misura, in perfetta armonia con la vostra storia e il vostro stile. Dall'arco della cerimonia alle centrotavola del ricevimento.",
-    items: ["Arco floreale per cerimonia", "Centrotavola e tablescape", "Bouquet sposa e mise en place", "Addobbi navata e percorso", "Fiori all'occhiello per le giacche", "Scenografie personalizzate"],
-  },
 ];
 
 export default function ServicesPage() {
@@ -164,7 +156,7 @@ export default function ServicesPage() {
     <main className="bg-[#111010]">
       <InternalHero
         label="I nostri servizi"
-        title="Quattro specialità,<br />un solo team."
+        title="Tre specialità,<br />un solo team."
         subtitle="Ogni servizio che offriamo è pensato in armonia con gli altri. Perché il vostro matrimonio sia perfetto in ogni sfumatura, senza compromessi."
         image="/images/service-music.jpg"
       />

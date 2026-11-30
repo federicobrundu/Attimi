@@ -5,7 +5,7 @@ import { motion } from "framer-motion";
 import { asset } from "@/lib/asset";
 
 const items = [
-  { src: asset("/images/portfolio-1.jpg"), alt: "Sposi sotto l'arco fiorito",      span: "md:col-span-2 md:row-span-2" },
+  { src: asset("/images/portfolio-1.jpg"), alt: "Sposi sotto l'arco",      span: "md:col-span-2 md:row-span-2" },
   { src: asset("/images/portfolio-2.jpg"), alt: "Allestimento tavola",              span: "" },
   { src: asset("/images/portfolio-3.jpg"), alt: "Fotografo al lavoro",              span: "" },
   { src: asset("/images/portfolio-4.jpg"), alt: "DJ set al matrimonio",             span: "md:col-span-2" },

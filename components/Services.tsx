@@ -26,13 +26,6 @@ const services = [
     subtitle: "Reportage fotografico, video cinematografico, riprese drone, post-produzione editoriale e album fine-art stampati in Italia.",
     tags: ["Reportage", "Video Cinema", "Drone", "Album Fine-Art"],
   },
-  {
-    key: "fiori",
-    image: asset("/images/service-flowers.jpg"),
-    label: "Fiori & Décor",
-    subtitle: "Allestimenti floreali, tablescape, archi scenici e decorazioni personalizzate studiate per amplificare l'atmosfera della location.",
-    tags: ["Floral Design", "Tablescape", "Archi", "Scenografie"],
-  },
 ];
 
 export default function Services() {
@@ -56,15 +49,11 @@ export default function Services() {
           Un solo team coordina ogni aspetto del vostro matrimonio.
           Nessun fornitore da inseguire. Solo un&rsquo;esperienza integrata, curata e senza stress.
         </p>
-        <p className="mt-4 max-w-lg font-sans text-sm leading-8 tracking-wide text-[#F8E9D8]/40">
-          Un solo team coordina ogni aspetto del vostro matrimonio.
-          Nessun fornitore da inseguire. Solo un&rsquo;esperienza integrata, curata e senza stress.
-        </p>
         <div className="mt-5 h-px w-12 bg-[#C7B299]/30" />
       </motion.div>
 
       {/* Cards grid */}
-      <div className="mx-auto grid max-w-6xl grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+      <div className="mx-auto grid max-w-6xl grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {services.map((s, i) => (
           <motion.article
             key={s.key}

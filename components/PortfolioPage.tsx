@@ -10,7 +10,6 @@ const categories = [
   { label: "Momenti", tag: "moments" },
   { label: "Backstage", tag: "backstage" },
   { label: "Dettagli", tag: "details" },
-  { label: "Décor", tag: "decor" },
   { label: "Foto & Video", tag: "media" },
 ];
 
@@ -18,9 +17,8 @@ const items = [
   { src: asset("/images/portfolio-1.jpg"),      alt: "Sposi sotto l'arco",        span: "md:col-span-2 md:row-span-2", label: "Momento" },
   { src: asset("/images/portfolio-2.jpg"),      alt: "Tablescape",                span: "",                            label: "Dettaglio" },
   { src: asset("/images/portfolio-3.jpg"),      alt: "Fotografo al lavoro",       span: "",                            label: "Backstage" },
-  { src: asset("/images/service-flowers.jpg"),  alt: "Allestimento floreale",     span: "md:col-span-2",               label: "Décor" },
   { src: asset("/images/portfolio-4.jpg"),      alt: "DJ set wedding",            span: "",                            label: "Musica" },
-  { src: asset("/images/portfolio-5.jpg"),      alt: "Ospiti in pista",           span: "",                            label: "Momenti" },
+  { src: asset("/images/portfolio-5.jpg"),      alt: "Ospiti in pista",           span: "md:col-span-2",                            label: "Momenti" },
   { src: asset("/images/service-music.jpg"),    alt: "Pianoforte al ricevimento", span: "md:col-span-2",               label: "Musica" },
   { src: asset("/images/service-photo-video.jpg"), alt: "Montaggio video",        span: "",                            label: "Video" },
   { src: asset("/images/hero-wedding.jpg"),     alt: "Atmosfera cerimonia",       span: "md:col-span-2 md:row-span-2", label: "Momento" },
@@ -33,7 +31,7 @@ export default function PortfolioPage() {
       <InternalHero
         label="I nostri matrimoni"
         title="Live Moments"
-        subtitle="Una selezione di attimi vissuti nei matrimoni che abbiamo costruito. Musica, luci, fiori, emozioni — ogni dettaglio racconta una storia."
+        subtitle="Una selezione di attimi vissuti nei matrimoni che abbiamo costruito. Musica, luci, emozioni — ogni dettaglio racconta una storia."
         image="/images/portfolio-3.jpg"
       />
 

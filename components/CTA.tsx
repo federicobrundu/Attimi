@@ -65,7 +65,7 @@ export default function CTA() {
         >
           Raccontateci di voi: dove vi siete innamorati, come immaginate quel giorno,
           cosa vi fa sorridere. Noi ci prendiamo cura di tutto il resto — musica,
-          fotografia, tecnologia e fiori — per trasformare ogni attimo in un ricordo
+          fotografia e tecnologia — per trasformare ogni attimo in un ricordo
           che dura per sempre.
         </motion.p>
 

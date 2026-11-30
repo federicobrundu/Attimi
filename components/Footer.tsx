@@ -12,7 +12,6 @@ const serviceLinks = [
   { label: "Musica & DJ Set", href: "/servizi#musica" },
   { label: "Servizi IT", href: "/servizi#it" },
   { label: "Fotografia & Video", href: "/servizi#foto" },
-  { label: "Fiori & Décor", href: "/servizi#fiori" },
 ];
 
 const socialLinks = [
