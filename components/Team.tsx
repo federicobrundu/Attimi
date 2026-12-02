@@ -20,18 +20,18 @@ const team: Persona[] = [
   {
     nome: "Andrea",
     ruolo: "DJ",
-    area: "Aperitivo, dopocena e party",
+    area: "Dall'aperitivo all'ultimo ballo",
     racconto:
-      "Andrea cura la parte DJ di ogni evento Attimi: dalla selezione lounge e deep house dell'aperitivo fino al dopocena, quando la pista si accende. Costruisce la scaletta insieme agli sposi e la adatta in tempo reale agli ospiti, anche nei format live con sax, violino e percussioni.",
+      "C'è un momento, in ogni matrimonio, in cui gli ospiti smettono di guardarsi intorno e iniziano a ballare. Andrea lavora per quel momento. Lo prepara con gli sposi brano dopo brano e la sera lo costruisce leggendo la sala: quando alzare il ritmo, quando lasciare spazio al sax o al violino, quando far partire la canzone che tutti aspettano. All'aperitivo è lounge e deep house, discreta ed elegante. Dopo cena è festa, fino all'ultimo pezzo.",
     foto: "/images/staff/andrea.jpg",
     instagram: "",
   },
   {
     nome: "Danila",
     ruolo: "Cantante",
-    area: "Cerimonia, aperitivo e cena spettacolo",
+    area: "La voce della vostra giornata",
     racconto:
-      "Danila dà voce ai momenti più importanti della giornata: interpretazioni raffinate durante la cerimonia, atmosfere lounge all'aperitivo e un repertorio vivace che coinvolge tutti gli invitati durante la cena. Sceglie con gli sposi i brani che raccontano la loro storia.",
+      "Una canzone sa dire quello che a volte le parole non riescono a dire. Per questo Danila sceglie ogni brano insieme agli sposi. In chiesa o in location accompagna l'ingresso e i momenti del rito con un'interpretazione intima e raffinata. All'aperitivo porta atmosfere lounge dal gusto internazionale. A cena coinvolge tutti, dai nonni agli amici, con un repertorio che fa cantare l'intera sala.",
     foto: "/images/staff/danila.jpg",
     instagram: "",
   },
@@ -74,7 +74,7 @@ export default function Team() {
           <h2 className="font-display text-4xl font-light text-[#F8E9D8] md:text-5xl">Le persone dietro la musica</h2>
           <div className="mt-5 h-px w-12 bg-[#C7B299]/30" />
           <p className="mt-6 max-w-2xl font-sans text-sm leading-8 tracking-wide text-[#F8E9D8]/60">
-            Ogni area dell&apos;evento ha un responsabile che la segue dal primo incontro all&apos;ultimo brano della serata.
+            Le persone che conoscerete al primo incontro sono le stesse che saranno con voi quel giorno, dalla prima nota all&apos;ultimo ballo.
           </p>
         </motion.div>
 
