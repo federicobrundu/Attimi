@@ -5,6 +5,7 @@ import Link from "next/link";
 import { motion } from "framer-motion";
 import { asset } from "@/lib/asset";
 import InternalHero from "@/components/InternalHero";
+import Team from "@/components/Team";
 
 const values = [
   { n: "01", label: "Unicità", body: "Ogni matrimonio è un progetto irripetibile. Non utilizziamo template: costruiamo ogni esperienza da zero, attorno a voi." },
@@ -115,6 +116,8 @@ export default function AboutPage() {
           ))}
         </div>
       </section>
+
+      <Team />
 
       {/* CTA */}
       <section className="px-6 py-24 text-center">
