@@ -14,6 +14,8 @@ type Persona = {
   foto: string;
   /** nome utente senza @, vuoto se non c'è */
   instagram: string;
+  /** autore della foto, se va citato */
+  credito?: string;
 };
 
 const team: Persona[] = [
@@ -24,7 +26,7 @@ const team: Persona[] = [
     racconto:
       "C'è un momento, in ogni matrimonio, in cui gli ospiti smettono di guardarsi intorno e iniziano a ballare. Andrea lavora per quel momento. Lo prepara con gli sposi brano dopo brano e la sera lo costruisce leggendo la sala: quando alzare il ritmo, quando lasciare spazio al sax o al violino, quando far partire la canzone che tutti aspettano. All'aperitivo è lounge e deep house, discreta ed elegante. Dopo cena è festa, fino all'ultimo pezzo.",
     foto: "/images/staff/andrea.jpg",
-    instagram: "",
+    instagram: "andreamollicone_dj",
   },
   {
     nome: "Danila",
@@ -33,7 +35,8 @@ const team: Persona[] = [
     racconto:
       "Una canzone sa dire quello che a volte le parole non riescono a dire. Per questo Danila sceglie ogni brano insieme agli sposi. In chiesa o in location accompagna l'ingresso e i momenti del rito con un'interpretazione intima e raffinata. All'aperitivo porta atmosfere lounge dal gusto internazionale. A cena coinvolge tutti, dai nonni agli amici, con un repertorio che fa cantare l'intera sala.",
     foto: "/images/staff/danila.jpg",
-    instagram: "",
+    instagram: "danila_da.ma",
+    credito: "Roberto Scorta",
   },
 ];
 
@@ -54,6 +57,11 @@ function Foto({ p }: { p: Persona }) {
           className="object-cover object-center transition-transform duration-700 group-hover:scale-[1.03]"
           onError={() => setErrore(true)}
         />
+      )}
+      {p.credito && !errore && (
+        <span className="absolute bottom-2 right-3 font-sans text-[9px] tracking-wider text-white/50">
+          Foto © {p.credito}
+        </span>
       )}
     </div>
   );
