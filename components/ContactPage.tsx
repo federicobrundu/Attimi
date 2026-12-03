@@ -16,7 +16,7 @@ export default function ContactPage() {
   const [error, setError] = useState("");
   const [form, setForm] = useState({ nome: "", email: "", telefono: "", data: "", messaggio: "", servizi: [] as string[], sito: "" });
 
-  const servizi = ["Musica & DJ Set", "Servizi IT", "Foto & Video"];
+  const servizi = ["Musica & DJ Set", "Sito e digitale", "Foto & Video"];
 
   const toggleServizio = (s: string) => {
     setForm((prev) => ({

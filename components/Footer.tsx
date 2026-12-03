@@ -10,13 +10,12 @@ const navLinks = [
 
 const serviceLinks = [
   { label: "Musica & DJ Set", href: "/servizi#musica" },
-  { label: "Servizi IT", href: "/servizi#it" },
+  { label: "Sito e digitale", href: "/servizi#it" },
   { label: "Fotografia & Video", href: "/servizi#foto" },
 ];
 
 const socialLinks = [
-  { label: "Instagram", href: "https://www.instagram.com/attimiwedding?stkn=MTR0cTl5ZmkwZXAxbQ==" },
-  { label: "Facebook", href: "https://facebook.com" },
+  { label: "Instagram", href: "https://www.instagram.com/attimiwedding/" },
 ];
 
 export default function Footer() {

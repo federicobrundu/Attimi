@@ -19,7 +19,7 @@ const playfair = Playfair_Display({
 export const metadata: Metadata = {
   title: "ATTIMI Wedding Experience",
   description:
-    "Musica, Servizi IT, Fotografia e Video per il tuo matrimonio. Roma | Italia & Destination Weddings.",
+    "Musica, Sito e digitale, Fotografia e Video per il tuo matrimonio. Roma | Italia & Destination Weddings.",
   openGraph: {
     title: "ATTIMI Wedding Experience",
     description: "Costruiamo esperienze che restano.",

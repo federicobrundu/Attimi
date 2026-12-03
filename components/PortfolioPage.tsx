@@ -22,7 +22,7 @@ const items = [
   { src: asset("/images/service-music.jpg"),    alt: "Pianoforte al ricevimento", span: "md:col-span-2",               label: "Musica" },
   { src: asset("/images/service-photo-video.jpg"), alt: "Montaggio video",        span: "",                            label: "Video" },
   { src: asset("/images/hero-wedding.jpg"),     alt: "Atmosfera cerimonia",       span: "md:col-span-2 md:row-span-2", label: "Momento" },
-  { src: asset("/images/service-it.jpg"),       alt: "Digitale al matrimonio",    span: "",                            label: "Servizi IT" },
+  { src: asset("/images/service-it.jpg"),       alt: "Digitale al matrimonio",    span: "",                            label: "Sito e digitale" },
 ];
 
 export default function PortfolioPage() {

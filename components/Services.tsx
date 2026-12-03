@@ -15,9 +15,9 @@ const services = [
   {
     key: "tech",
     image: asset("/images/service-it.jpg"),
-    label: "Servizi IT",
-    subtitle: "Sito matrimonio personalizzato, partecipazioni digitali, cloud foto istantanee, QR code ospiti e mini-app evento.",
-    tags: ["Sito Matrimonio", "Cloud Foto", "QR Code", "Mini-App"],
+    label: "Sito e digitale",
+    subtitle: "Il sito delle vostre nozze, le partecipazioni digitali, le conferme di presenza online e la galleria foto condivisa con gli ospiti.",
+    tags: ["Sito di nozze", "Partecipazioni", "Conferme online", "Galleria foto"],
   },
   {
     key: "foto",
@@ -46,8 +46,8 @@ export default function Services() {
           Tutto sotto un&rsquo;unica regia.
         </h2>
         <p className="mt-4 max-w-lg font-sans text-sm leading-8 tracking-wide text-[#F8E9D8]/40">
-          Un solo team coordina ogni aspetto del vostro matrimonio.
-          Nessun fornitore da inseguire. Solo un&rsquo;esperienza integrata, curata e senza stress.
+          Musica, sito e immagini della giornata con un solo referente.
+          Meno fornitori da coordinare, più tempo per godervi i preparativi.
         </p>
         <div className="mt-5 h-px w-12 bg-[#C7B299]/30" />
       </motion.div>

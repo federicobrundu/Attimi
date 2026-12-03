@@ -79,11 +79,11 @@ function MusicaSection() {
           >
             <p className="mb-3 font-sans text-[10px] uppercase tracking-[0.4em] text-[#C7B299]/60">Musica & DJ Set</p>
             <h2 className="font-display text-3xl font-light leading-snug text-[#F8E9D8] md:text-4xl">
-              I nostri servizi musicali per il matrimonio
+              Una colonna sonora per ogni momento
             </h2>
             <div className="my-6 h-px w-10 bg-[#C7B299]/30" />
             <p className="font-sans text-sm leading-8 tracking-wide text-[#F8E9D8]/50">
-              Dalla cerimonia al dopocena, musicisti dal vivo e DJ scelti per ogni momento della giornata.
+              Il sì, il brindisi, la cena, la pista: quattro momenti con quattro atmosfere diverse. Per ognuno vi proponiamo gli strumenti, le voci e il repertorio giusti.
             </p>
           </motion.div>
         </div>
@@ -124,7 +124,7 @@ function MusicaSection() {
         >
           <h3 className="font-display text-2xl font-light italic text-[#C7B299]">Dalla cerimonia al dopocena</h3>
           <p className="mt-4 font-sans text-sm leading-8 tracking-wide text-[#F8E9D8]/50">
-            Possiamo accompagnare ogni fase dell&apos;evento con soluzioni musicali coordinate, creando un percorso sonoro coerente che rende il matrimonio un&apos;esperienza unica, elegante e perfettamente personalizzata.
+            Potete sceglierci per un solo momento o per tutta la giornata. Nel secondo caso la musica segue un unico filo, senza vuoti né salti di stile tra un momento e l&apos;altro.
           </p>
         </motion.div>
       </div>
@@ -135,18 +135,18 @@ function MusicaSection() {
 const services = [
   {
     id: "it",
-    label: "Servizi IT",
+    label: "Sito e digitale",
     image: asset("/images/service-it.jpg"),
-    headline: "La tecnologia che non si vede, ma si sente.",
-    body: "Creiamo strumenti digitali eleganti per rendere il vostro matrimonio più connesso e condivisibile. Dal sito personalizzato alle foto istantanee in cloud, fino ai QR code sui tavoli.",
-    items: ["Sito matrimonio personalizzato", "Partecipazioni digitali animate", "Cloud foto istantanee per gli ospiti", "QR code su ogni tavolo", "Mini-app evento con programma e mappa"],
+    headline: "Tutto quello che gli invitati devono sapere, in un link.",
+    body: "Creiamo il sito delle vostre nozze: programma, luoghi, conferme di presenza e lista nozze, da condividere con un messaggio. Il giorno del matrimonio, un QR code sui tavoli permette agli ospiti di raccogliere tutte le foto in un'unica galleria.",
+    items: ["Sito di nozze su misura", "Partecipazioni digitali animate", "Conferme di presenza online", "Galleria foto condivisa con gli ospiti", "QR code sui tavoli"],
   },
   {
     id: "foto",
     label: "Foto & Video",
     image: asset("/images/service-photo-video.jpg"),
     headline: "Immagini che raccontano, emozioni che restano.",
-    body: "Un team di fotografi e videomaker con un occhio cinematografico e un approccio editoriale. Ogni scatto è scelto, ogni sequenza è costruita per emozionare — anche tra vent'anni.",
+    body: "Fotografi e videomaker con uno sguardo cinematografico raccontano la vostra giornata così com'è: gli sguardi, le risate, la festa. Immagini pensate per emozionarvi anche tra vent'anni.",
     items: ["Reportage fotografico full day", "Video cinematografico con colonna sonora originale", "Riprese con drone autorizzato", "Secondo fotografo e videografo", "Album fine-art stampato in Italia", "Consegna digitale con galleria privata"],
   },
 ];
@@ -156,8 +156,8 @@ export default function ServicesPage() {
     <main className="bg-[#111010]">
       <InternalHero
         label="I nostri servizi"
-        title="Tre specialità,<br />un solo team."
-        subtitle="Ogni servizio che offriamo è pensato in armonia con gli altri. Perché il vostro matrimonio sia perfetto in ogni sfumatura, senza compromessi."
+        title="La musica al centro.<br />Tutto il resto, intorno."
+        subtitle="Il cuore di Attimi è la musica dal vivo. Accanto curiamo il sito delle vostre nozze e le immagini della giornata, così avete un solo riferimento dal primo incontro all'ultimo ballo."
         image="/images/service-music.jpg"
       />
 
@@ -222,7 +222,7 @@ export default function ServicesPage() {
           transition={{ duration: 0.7, ease: "easeOut" as const }}
           className="font-display text-3xl font-light italic text-[#C7B299]"
         >
-          Non avete trovato esattamente quello che cercate?
+          Avete in mente qualcosa di diverso?
         </motion.h2>
         <motion.p
           initial={{ opacity: 0, y: 12 }}
@@ -231,7 +231,7 @@ export default function ServicesPage() {
           transition={{ duration: 0.7, ease: "easeOut" as const, delay: 0.15 }}
           className="mt-4 font-sans text-sm leading-8 tracking-wide text-[#F8E9D8]/45"
         >
-          Ogni proposta è costruita attorno a voi. Scriveteci e troviamo insieme la soluzione giusta.
+          Raccontateci come immaginate la vostra giornata: costruiamo la proposta partendo da lì.
         </motion.p>
         <motion.div
           initial={{ opacity: 0 }}
