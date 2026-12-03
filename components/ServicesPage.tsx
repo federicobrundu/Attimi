@@ -138,8 +138,8 @@ const services = [
     label: "Servizi IT",
     image: asset("/images/service-it.jpg"),
     headline: "La tecnologia che non si vede, ma si sente.",
-    body: "Creiamo strumenti digitali eleganti per rendere il vostro matrimonio più connesso e condivisibile. Dal sito personalizzato alle foto istantanee in cloud, fino allo streaming live per chi è lontano.",
-    items: ["Sito matrimonio personalizzato", "Partecipazioni digitali animate", "Cloud foto istantanee per gli ospiti", "QR code su ogni tavolo", "Mini-app evento con programma e mappa", "Streaming live per chi non può essere presente"],
+    body: "Creiamo strumenti digitali eleganti per rendere il vostro matrimonio più connesso e condivisibile. Dal sito personalizzato alle foto istantanee in cloud, fino ai QR code sui tavoli.",
+    items: ["Sito matrimonio personalizzato", "Partecipazioni digitali animate", "Cloud foto istantanee per gli ospiti", "QR code su ogni tavolo", "Mini-app evento con programma e mappa"],
   },
   {
     id: "foto",
