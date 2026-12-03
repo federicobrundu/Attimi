@@ -8,7 +8,7 @@ import InternalHero from "@/components/InternalHero";
 
 /** Indirizzo della piattaforma che riceve le richieste (visibili nel pannello agenzia) */
 const CONTATTI_URL =
-  process.env.NEXT_PUBLIC_CONTATTI_URL ?? "https://questionario.attimi-weddings.it/api/contatto";
+  process.env.NEXT_PUBLIC_CONTATTI_URL ?? "https://nozze.attimi-weddings.it/api/contatto";
 
 export default function ContactPage() {
   const [sent, setSent] = useState(false);
