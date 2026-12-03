@@ -77,7 +77,7 @@ export default function CTA() {
           className="mt-12 flex flex-col items-center gap-4 sm:flex-row sm:justify-center"
         >
           <a
-            href="mailto:info@attimiexperience.it"
+            href="mailto:info@attimi-weddings.it"
             className="inline-block bg-[#C7B299] px-10 py-4 font-sans text-[11px] uppercase tracking-[0.3em] text-[#111010] transition-opacity duration-300 hover:opacity-80"
           >
             Richiedi una proposta

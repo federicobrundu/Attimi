@@ -32,10 +32,10 @@ export default function Footer() {
               Costruiamo esperienze che restano.
             </p>
             <a
-              href="mailto:info@attimiexperience.it"
+              href="mailto:info@attimi-weddings.it"
               className="mt-2 font-sans text-[11px] tracking-wide text-[#F8E9D8]/30 transition-colors duration-200 hover:text-[#C7B299]"
             >
-              info@attimiexperience.it
+              info@attimi-weddings.it
             </a>
           </div>
 

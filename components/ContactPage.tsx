@@ -8,7 +8,7 @@ import InternalHero from "@/components/InternalHero";
 
 /** Indirizzo della piattaforma che riceve le richieste (visibili nel pannello agenzia) */
 const CONTATTI_URL =
-  process.env.NEXT_PUBLIC_CONTATTI_URL ?? "https://nozze-pubblico.f-brundu7.workers.dev/api/contatto";
+  process.env.NEXT_PUBLIC_CONTATTI_URL ?? "https://questionario.attimi-weddings.it/api/contatto";
 
 export default function ContactPage() {
   const [sent, setSent] = useState(false);
@@ -203,14 +203,14 @@ export default function ContactPage() {
               <p className="mb-4 font-sans text-[10px] uppercase tracking-[0.4em] text-[#C7B299]/50">Contattateci</p>
               <div className="flex flex-col gap-5">
                 <a
-                  href="mailto:info@attimiexperience.it"
+                  href="mailto:info@attimi-weddings.it"
                   className="group flex items-start gap-4"
                 >
                   <span className="mt-1 h-px w-4 shrink-0 bg-[#C7B299]/40 transition-all duration-300 group-hover:w-8" />
                   <div>
                     <p className="font-sans text-[10px] uppercase tracking-[0.25em] text-[#F8E9D8]/40">Email</p>
                     <p className="mt-1 font-sans text-sm tracking-wide text-[#F8E9D8]/70 transition-colors duration-200 group-hover:text-[#C7B299]">
-                      info@attimiexperience.it
+                      info@attimi-weddings.it
                     </p>
                   </div>
                 </a>
