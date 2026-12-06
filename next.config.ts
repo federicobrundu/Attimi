@@ -1,6 +1,6 @@
 import type { NextConfig } from "next";
 
-/** Vuoto in locale; in CI = /NomeRepo (es. /Attimi) per GitHub Pages */
+/** Il sito è pubblicato su Cloudflare alla radice del dominio: nessun prefisso di percorso */
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
 const nextConfig: NextConfig = {
